@@ -1,0 +1,16 @@
+{
+  "name": "古文単語94語 フラッシュカード",
+  "short_name": "古文94語",
+  "display": "standalone",
+  "start_url": ".",
+  "background_color": "#f3f5f9",
+  "theme_color": "#1e7a4c",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
